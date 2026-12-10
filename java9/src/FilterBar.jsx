@@ -1,13 +1,13 @@
+import React from "react";
+
 export default function FilterBar({ search, onSearchChange }) {
   return (
-    <div className="controls">
-      <label htmlFor="search">Kërko aktivitet:</label>
+    <div>
       <input
-        id="search"
         type="text"
+        placeholder="Kërko aktivitetin..."
         value={search}
-        onChange={(e) => onSearchChange(e.target.value)}
-        placeholder="p.sh. poster"
+        onChange={(event) => onSearchChange(event.target.value)}
       />
     </div>
   );

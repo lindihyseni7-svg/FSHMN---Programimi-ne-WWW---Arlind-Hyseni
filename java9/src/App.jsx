@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import { activities } from "./data.js";
 import ActivityCard from "./ActivityCard.jsx";
 import FilterBar from "./FilterBar.jsx";
@@ -6,7 +6,6 @@ import FilterBar from "./FilterBar.jsx";
 export default function App() {
   const [search, setSearch] = useState("");
 
-  // Filtro aktivitetet sipas tekstit të kërkuar
   const filteredActivities = activities.filter((activity) =>
     activity.title.toLowerCase().includes(search.trim().toLowerCase())
   );
